@@ -3,8 +3,8 @@ class OuroborosAi < Formula
 
   desc "AI coding agent harness with answer-key withholding"
   homepage "https://github.com/Q00/ouroboros"
-  url "https://files.pythonhosted.org/packages/16/e0/a0b0891c17f45d1ec2c0302b59ab2fb620be2cc6c8538f9fb932952e6a1b/ouroboros_ai-0.65.10.tar.gz"
-  sha256 "7ea58038ccd4986ef82da6c33d8f89111019369e3b9b3a52a866f8cc3d02a6d1"
+  url "https://files.pythonhosted.org/packages/81/59/b4c88a752f0496fe2501166a6a13e8a295a0a08a893c03d0743a73e25a84/ouroboros_ai-0.65.11.tar.gz"
+  sha256 "dde31b8a1c44365b7f6b34cdeccf2deaedcb00e1ee0f5df9f25883f3e29aa786"
   license "MIT"
 
   depends_on "rust" => :build
@@ -253,8 +253,8 @@ class OuroborosAi < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/cf/da/71994d1a28a031c9b295196317ce1131c0c2f6e015ecfff7f2613cd33793/sse_starlette-4.0.2.tar.gz"
-    sha256 "525f5965119cfe176966e305a54cd21ffe804df812e8d77263626c4e15859cc5"
+    url "https://files.pythonhosted.org/packages/58/af/24c17900062dc8707632fa44de66573d6dc587d4fb3fe270a0f74be3c9a2/sse_starlette-4.0.3.tar.gz"
+    sha256 "e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4"
   end
 
   resource "starlette" do
